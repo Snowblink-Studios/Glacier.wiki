@@ -5,7 +5,12 @@
 Pascal case (i.e. `WaterBottle.cs`)  
 Pascal case (i.e. `IBottle.cs`)
 ## Unity ScriptableObjects
-Pascal case with `"SO"` suffix (i.e. `EventChannelSO.cs`)
+- For scripts, Pascal case with `"SO"` suffix (i.e. `EventChannelSO.cs`)  
+- For assets, use underscores then suffix `"EventChannel"` for EventChannels  
+i.e. `OnClick_EventChannelSO.asset`  
+- Use underscores then parameters then suffix `"EventChannel"` for EventChannels  
+i.e. `OnNameChanged_String_EventChannelSO.asset`  
+i.e. `OnLevelLoaded_Int_Inventory_EventChannelSO.asset`
 ## Unity Serialized Fields
 Camel case WITHOUT underscore prefix
 ```csharp
